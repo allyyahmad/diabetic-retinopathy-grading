@@ -1,0 +1,21 @@
+# Data (download instructions in README)
+data/
+features/
+*.pt
+
+# Unrelated local material (not part of this project)
+chest_xray/
+pretrained_model/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
